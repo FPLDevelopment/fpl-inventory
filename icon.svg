@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <!-- Icon tile: FPL green, slightly lighter at the top (same tile as the FPL Timesheet icon) -->
+    <linearGradient id="bg" x1="0" y1="0" x2="0.18" y2="1">
+      <stop offset="0%" stop-color="#186847"/>
+      <stop offset="48%" stop-color="#0d5235"/>
+      <stop offset="100%" stop-color="#083821"/>
+    </linearGradient>
+    <radialGradient id="topGlow" cx="50%" cy="18%" r="72%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="42%" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Light clipboard: warm off-white, lit from above (matches the timesheet clock face) -->
+    <linearGradient id="board" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#f7f5f0"/>
+      <stop offset="100%" stop-color="#e4e0d4"/>
+    </linearGradient>
+    <linearGradient id="clip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#d8d4c8"/>
+    </linearGradient>
+    <linearGradient id="kraft-front" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f3e6c0"/>
+      <stop offset="100%" stop-color="#ddc890"/>
+    </linearGradient>
+    <linearGradient id="kraft-side" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d4c294"/>
+      <stop offset="100%" stop-color="#b89c68"/>
+    </linearGradient>
+    <linearGradient id="kraft-top" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0%" stop-color="#f8efd4"/>
+      <stop offset="100%" stop-color="#e6d4a4"/>
+    </linearGradient>
+    <linearGradient id="tape" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0d56a"/>
+      <stop offset="45%" stop-color="#e0b84a"/>
+      <stop offset="100%" stop-color="#c9a24a"/>
+    </linearGradient>
+    <filter id="drop" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+  </defs>
+
+  <!-- Full-bleed square background. No transparency, no pre-rounded corners. -->
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <rect width="1024" height="1024" fill="url(#topGlow)"/>
+
+  <g transform="translate(512 512) scale(1.0) translate(-512 -512)">
+    <!-- Soft contact shadow under the clipboard and the box -->
+    <g transform="translate(0 16)" fill="#04150e" opacity="0.38" filter="url(#drop)">
+      <rect x="336.0" y="96" width="188" height="128" rx="30"/>
+      <rect x="150" y="196" width="560" height="700" rx="42"/>
+      <path d="M548.0,568.0 L878.0,568.0 L878.0,800.0 L548.0,800.0 Z"/>
+      <path d="M878.0,568.0 L990.0,466.0 L990.0,698.0 L878.0,800.0 Z"/>
+      <path d="M548.0,568.0 L660.0,466.0 L990.0,466.0 L878.0,568.0 Z"/>
+    </g>
+
+    <!-- Clipboard board -->
+    <rect x="150" y="196" width="560" height="700" rx="42" fill="url(#board)"/>
+    <rect x="150" y="196" width="560" height="700" rx="42" fill="none" stroke="#d8d4c8" stroke-width="6"/>
+
+    <!-- Check rows -->
+    <g>
+      <path d="M217.3,333.8 L194.7,356.4 L223.5,385.2 L295.8,328.3 L271.7,307.2 L222.7,363.4 Z" fill="#0d5235"/><path d="M290.0,320.0 h350.0 v28 H290.0 Z" fill="#7a9084"/>
+      <path d="M217.3,425.8 L194.7,448.4 L223.5,477.2 L295.8,420.3 L271.7,399.2 L222.7,455.4 Z" fill="#0d5235"/><path d="M290.0,412.0 h350.0 v28 H290.0 Z" fill="#7a9084"/>
+      <path d="M217.3,517.8 L194.7,540.4 L223.5,569.2 L295.8,512.3 L271.7,491.2 L222.7,547.4 Z" fill="#0d5235"/><path d="M290.0,504.0 h350.0 v28 H290.0 Z" fill="#7a9084"/>
+      <path d="M217.3,609.8 L194.7,632.4 L223.5,661.2 L295.8,604.3 L271.7,583.2 L222.7,639.4 Z" fill="#0d5235"/><path d="M290.0,596.0 h350.0 v28 H290.0 Z" fill="#7a9084"/>
+      <path d="M217.3,701.8 L194.7,724.4 L223.5,753.2 L295.8,696.3 L271.7,675.2 L222.7,731.4 Z" fill="#0d5235"/><path d="M290.0,688.0 h350.0 v28 H290.0 Z" fill="#7a9084"/>
+    </g>
+
+    <!-- Clip on top of the board (drawn after, so it sits over the edge) -->
+    <rect x="336.0" y="96" width="188" height="128" rx="30" fill="url(#clip)" stroke="#c9c4b6" stroke-width="6"/>
+    <rect x="391.0" y="140" width="78" height="28" rx="10" fill="#0d5235" opacity="0.55"/>
+    <!-- small highlight on the clip -->
+    <rect x="358.0" y="112" width="144" height="14" rx="7" fill="#ffffff" opacity="0.45"/>
+
+    <!-- Closed cardboard box, overlapping the lower-right of the clipboard -->
+    <path d="M548.0,568.0 L878.0,568.0 L878.0,800.0 L548.0,800.0 Z" fill="url(#kraft-front)" stroke="#8a7a4a" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M878.0,568.0 L990.0,466.0 L990.0,698.0 L878.0,800.0 Z" fill="url(#kraft-side)" stroke="#8a7a4a" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M548.0,568.0 L660.0,466.0 L990.0,466.0 L878.0,568.0 Z" fill="url(#kraft-top)" stroke="#8a7a4a" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M660.0,466.0 L878.0,568.0" fill="none" stroke="#7a6a3a" stroke-width="9" stroke-linecap="round"/><path d="M548.0,568.0 L990.0,466.0" fill="none" stroke="#7a6a3a" stroke-width="9" stroke-linecap="round"/><path d="M713.0,568.0 L825.0,466.0" fill="none" stroke="#7a6a3a" stroke-width="8" stroke-linecap="round"/>
+    <path d="M590.2,547.6 L880.6,547.6 L900.8,529.2 L610.4,529.2 Z" fill="url(#tape)" stroke="#a68432" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+</svg>
