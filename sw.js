@@ -1,4 +1,4 @@
-const CACHE = 'fpl-inventory-v3';
+const CACHE = 'fpl-inventory-v4';
 const ASSETS = ['./', './index.html', './manifest.json', './apple-touch-icon.png', './icon-192.png', './icon-512.png', './icon-192-maskable.png', './icon-512-maskable.png', './screenshot-wide.png', './screenshot-narrow.png'];
 
 self.addEventListener('install', e => {
